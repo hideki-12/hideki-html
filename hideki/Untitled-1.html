@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animais</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f0f8ff;
+}
+
+.container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 150px;
+    height: 150px;
+    background-color: #e0f7fa;
+    border-radius: 15px;
+    text-decoration: none;
+    color: black;
+    overflow: hidden;
+    display: block;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.card p {
+    margin: 5px;
+    font-weight: bold;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+}
+
+.popup:target {
+    display: block;
+}
+
+.popup-content {
+    background: white;
+    width: 300px;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.close {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: #4dd0e1;
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>My team in Omega Ruby</h2>
+
+    <div class="grid">
+
+        <a href="#blaziken" class="card">
+            <img src="Pokemans_257.webp">
+            <p>blaziken</p>
+        </a>
+
+        <a href="#gardevoir" class="card">
+            <img src="78f86642d278cdd.webp">
+            <p>Gardevoir</p>
+        </a>
+
+        <a href="#walrein" class="card">
+            <img src="Pokemans_365.webp">
+            <p>walrein</p>
+        </a>
+
+        <a href="#manetric" class="card">
+            <img src="09a8dd61314e7be.png">
+            <p>Manetric</p>
+        </a>
+
+        <a href="#flygon" class="card">
+            <img src="flygon.png">
+            <p>Flygon</p>
+        </a>
+
+        <a href="#urso" class="card">
+            <img src="https://source.unsplash.com/200x200/?bear">
+            <p>Urso</p>
+        </a>
+
+    </div>
+</div>
+<div id="leao" class="popup">
+    <div class="popup-content">
+        <h3>Leão</h3>
+        <p>O leão é conhecido como o rei da selva e vive em grupos chamados alcateias.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="tigre" class="popup">
+    <div class="popup-content">
+        <h3>Tigre</h3>
+        <p>O tigre é o maior felino do mundo e possui listras únicas.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="elefante" class="popup">
+    <div class="popup-content">
+        <h3>Elefante</h3>
+        <p>O elefante é o maior animal terrestre e tem excelente memória.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="cachorro" class="popup">
+    <div class="popup-content">
+        <h3>Cachorro</h3>
+        <p>O cachorro é conhecido como o melhor amigo do homem.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="gato" class="popup">
+    <div class="popup-content">
+        <h3>Gato</h3>
+        <p>O gato é um animal independente e muito ágil.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+<div id="urso" class="popup">
+    <div class="popup-content">
+        <h3>Urso</h3>
+        <p>Os ursos são mamíferos fortes e podem viver em florestas e regiões frias.</p>
+        <a href="#" class="close">Fechar</a>
+    </div>
+</div>
+
+</body>
+</html>
